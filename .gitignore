@@ -1,0 +1,5 @@
+.DS_Store
+*.wav
+*.aif
+*.aiff
+samples/
